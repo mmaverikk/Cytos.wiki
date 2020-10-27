@@ -48,6 +48,6 @@ As computer simulations play a crucial tool in study and applications of morphog
   - For easy control in environment, user can use spectator mode
 
 ### Modules - dependecy tree
-![Modules - dependecy tree](http://mmaverikk.borec.cz/images/Cytos/DependencyTree.jpg)
+![Modules - dependecy tree](https://github.com/mmaverikk/Cytos/blob/master/Images/DependencyTree.png)
 
 
